@@ -6,3 +6,5 @@ struct Vector2 {
 };
 
 Vector2 Add(Vector2 a, Vector2 b);
+Vector2 Subtract(Vector2 a, Vector2 b);
+Vector2 Scale(Vector2 v, float scalar);
