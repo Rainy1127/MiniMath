@@ -37,9 +37,34 @@ int main()
 	result = Scale(first, scalar);
 
 	std::cout << "== Scale ==\n";
-	std::cout << "First vector: ";
+	std::cout << "Vector: ";
 	PrintVector(first);
 	std::cout << "Scalar: " << scalar << '\n';
 	std::cout << "Result: ";
 	PrintVector(result);
+
+	std::cout << "\n=====================\n\n";
+
+	Vector2 third{ 3.f, 4.f };
+	float length{ Length(third) };
+
+	std::cout << "== Length ==\n";
+	std::cout << "Vector: ";
+	PrintVector(third);
+	std::cout << "Length: " << length << '\n';
+
+	std::cout << "\n=====================\n\n";
+
+	result = Normalize(third);
+	Vector2 zero{};
+
+	std::cout << "== Normalize ==\n";
+	std::cout << "Vector: ";
+	PrintVector(third);
+	std::cout << "Normalized: ";
+	PrintVector(result);
+	std::cout << "Length after normalization: " << Length(result) << '\n';
+	std::cout << "Normalized zero vector: ";
+	PrintVector(Normalize(zero));
+
 }
